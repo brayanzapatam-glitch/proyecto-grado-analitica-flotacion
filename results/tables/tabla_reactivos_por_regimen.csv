@@ -1,0 +1,5 @@
+﻿Reactivo,Régimen,Horas,% SiO₂ medio,Spearman con % SiO₂,Valor p,Decil con menor % SiO₂,Rango de % SiO₂ medio entre deciles
+almidon,Flujo normal,3165,2.198,-0.085,0.0,5,0.426
+almidon,Flujo reducido,622,2.15,-0.05,0.2162,10,0.412
+amina,Flujo normal,3165,2.198,0.189,0.0,2,0.544
+amina,Flujo reducido,622,2.15,0.304,0.0,3,1.069

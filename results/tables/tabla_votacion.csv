@@ -1,0 +1,3 @@
+﻿Modelo,RMSE CV,RMSE prueba,MAE prueba,R² prueba
+Lasso,0.7066 ± 0.0850,0.6906,0.4837,0.4922
+"Votación (Lasso, Regresión lineal, SVR (kernel RBF))",0.7066 ± 0.0871,0.6867,0.4745,0.4979

@@ -1,0 +1,50 @@
+﻿Modelo,Hiperparámetro,Espacio de búsqueda,Mejor valor,Pruebas de Optuna
+Persistencia (línea base),—,Sin hiperparámetros,—,0
+Media de entrenamiento,—,Sin hiperparámetros,—,0
+Regresión lineal,k (variables seleccionadas),"entero [5, 79]",5,20
+ARIMA,p,"entero [0, 3]",2,20
+ARIMA,d,"entero [0, 1]",1,20
+ARIMA,q,"entero [0, 2]",2,20
+Ridge,k (variables seleccionadas),"entero [5, 79]",13,20
+Ridge,alpha,"real log [0.001, 1000]",11.33792,20
+Lasso,k (variables seleccionadas),"entero [5, 79]",56,20
+Lasso,alpha,"real log [0.0001, 1]",0.05597,20
+KNN,k (variables seleccionadas),"entero [5, 79]",5,20
+KNN,n_neighbors,"entero [3, 60]",50,20
+KNN,weights,"{uniform, distance}",uniform,20
+SVR (kernel RBF),k (variables seleccionadas),"entero [5, 79]",9,20
+SVR (kernel RBF),C,"real log [0.1, 100]",3.44986,20
+SVR (kernel RBF),epsilon,"real [0.01, 0.5]",0.28733,20
+SVR (kernel RBF),gamma,"real log [0.0001, 0.1]",0.00066,20
+Árbol de decisión,k (variables seleccionadas),"entero [5, 79]",5,20
+Árbol de decisión,max_depth,"entero [2, 12]",12,20
+Árbol de decisión,min_samples_leaf,"entero [5, 100]",54,20
+Random Forest,k (variables seleccionadas),"entero [5, 79]",5,20
+Random Forest,n_estimators,"entero [100, 400]",381,20
+Random Forest,max_depth,"entero [3, 20]",15,20
+Random Forest,min_samples_leaf,"entero [1, 30]",29,20
+Random Forest,max_features,"{sqrt, 0.3, 0.5, 1.0}",sqrt,20
+XGBoost,k (variables seleccionadas),"entero [5, 79]",25,20
+XGBoost,n_estimators,"entero [100, 800]",235,20
+XGBoost,learning_rate,"real log [0.01, 0.3]",0.01026,20
+XGBoost,max_depth,"entero [2, 8]",2,20
+XGBoost,subsample,"real [0.6, 1.0]",0.76748,20
+XGBoost,colsample_bytree,"real [0.5, 1.0]",0.54587,20
+XGBoost,min_child_weight,"entero [1, 20]",17,20
+XGBoost,reg_lambda,"real log [0.001, 10]",0.00361,20
+LightGBM,k (variables seleccionadas),"entero [5, 79]",5,20
+LightGBM,n_estimators,"entero [100, 800]",272,20
+LightGBM,learning_rate,"real log [0.01, 0.3]",0.01006,20
+LightGBM,num_leaves,"entero [8, 64]",23,20
+LightGBM,min_child_samples,"entero [10, 100]",61,20
+LightGBM,subsample,"real [0.6, 1.0]",0.66172,20
+LightGBM,colsample_bytree,"real [0.5, 1.0]",0.64905,20
+Perceptrón multicapa (MLP),k (variables seleccionadas),"entero [5, 79]",7,20
+Perceptrón multicapa (MLP),capas,"{32, 64, 64-32, 128-64}",128-64,20
+Perceptrón multicapa (MLP),alpha,"real log [1e-05, 0.1]",0.00015,20
+Perceptrón multicapa (MLP),learning_rate_init,"real log [0.0001, 0.01]",0.00497,20
+LSTM,L,"{6, 12, 24}",6,20
+LSTM,unidades,"{16, 32, 64}",32,20
+LSTM,dropout,"real [0.0, 0.3]",0.10049,20
+LSTM,lr,"real log [0.0001, 0.01]",0.00257,20
+LSTM,batch,"{32, 64}",32,20

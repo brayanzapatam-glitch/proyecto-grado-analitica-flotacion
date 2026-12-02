@@ -1,0 +1,4 @@
+﻿Modelo,Error absoluto medio (puntos de % SiO₂),"Horas con error < 0,5 puntos (de cada 100)","Horas con error < 0,25 puntos (de cada 100)",Horas de sílice alta (> 3.68 %) detectadas (de cada 100),Falsas alarmas (de cada 100 horas normales)
+ARIMA,0.471,67.6,43.3,31.0,1.8
+Lasso,0.484,68.3,35.6,12.7,1.0
+Persistencia (línea base),0.468,68.6,47.1,50.7,4.8

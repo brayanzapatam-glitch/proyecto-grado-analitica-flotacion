@@ -1,0 +1,80 @@
+﻿Variable,Grupo,Fórmula,Justificación,Tipo
+fe_alim,Alimentación,"fe_alim(t), media de la hora",Calidad de la alimentación (variable original),Original
+sio2_alim,Alimentación,"sio2_alim(t), media de la hora",Calidad de la alimentación (variable original),Original
+almidon,Reactivos,"almidon(t), media de la hora",Dosis de depresor (variable original),Original
+amina,Reactivos,"amina(t), media de la hora",Dosis de colector (variable original),Original
+flujo_pulpa,Pulpa y régimen,"flujo_pulpa(t), media de la hora",Carga del circuito (variable original),Original
+ph,Pulpa y régimen,"ph(t), media de la hora",Condición química de la pulpa (variable original),Original
+densidad,Pulpa y régimen,"densidad(t), media de la hora",Contenido de sólidos (variable original),Original
+aire_c1,Aire y nivel de columnas,"aire_c1(t), media de la hora",Variable de operación de la columna (variable original),Original
+aire_c2,Aire y nivel de columnas,"aire_c2(t), media de la hora",Variable de operación de la columna (variable original),Original
+aire_c3,Aire y nivel de columnas,"aire_c3(t), media de la hora",Variable de operación de la columna (variable original),Original
+aire_c4,Aire y nivel de columnas,"aire_c4(t), media de la hora",Variable de operación de la columna (variable original),Original
+aire_c5,Aire y nivel de columnas,"aire_c5(t), media de la hora",Variable de operación de la columna (variable original),Original
+aire_c6,Aire y nivel de columnas,"aire_c6(t), media de la hora",Variable de operación de la columna (variable original),Original
+aire_c7,Aire y nivel de columnas,"aire_c7(t), media de la hora",Variable de operación de la columna (variable original),Original
+nivel_c1,Aire y nivel de columnas,"nivel_c1(t), media de la hora",Variable de operación de la columna (variable original),Original
+nivel_c2,Aire y nivel de columnas,"nivel_c2(t), media de la hora",Variable de operación de la columna (variable original),Original
+nivel_c3,Aire y nivel de columnas,"nivel_c3(t), media de la hora",Variable de operación de la columna (variable original),Original
+nivel_c4,Aire y nivel de columnas,"nivel_c4(t), media de la hora",Variable de operación de la columna (variable original),Original
+nivel_c5,Aire y nivel de columnas,"nivel_c5(t), media de la hora",Variable de operación de la columna (variable original),Original
+nivel_c6,Aire y nivel de columnas,"nivel_c6(t), media de la hora",Variable de operación de la columna (variable original),Original
+nivel_c7,Aire y nivel de columnas,"nivel_c7(t), media de la hora",Variable de operación de la columna (variable original),Original
+aire_c1_3,Aire y nivel de columnas,"media(aire_c1, aire_c2, aire_c3)",Resume un grupo con VIF alto (aire_c1 y aire_c3 > 10),Creada
+aire_c4_7,Aire y nivel de columnas,media(aire_c4 … aire_c7),Resume variables casi fijas por el control y muy correlacionadas,Creada
+nivel_c1_3,Aire y nivel de columnas,media(nivel_c1 … nivel_c3),Resume niveles correlacionados entre sí,Creada
+nivel_c4_7,Aire y nivel de columnas,media(nivel_c4 … nivel_c7),Resume niveles correlacionados entre sí,Creada
+ratio_amina_almidon,Reactivos,amina(t) / almidon(t),"La selectividad depende del balance colector/depresor (Nakhaei e Irannajad, 2018)",Creada
+dosis_amina,Reactivos,amina(t) / flujo_pulpa(t),Dosis de colector por unidad de pulpa alimentada,Creada
+dosis_almidon,Reactivos,almidon(t) / flujo_pulpa(t),Dosis de depresor por unidad de pulpa alimentada,Creada
+delta_amina,Reactivos,amina(t) − amina(t−1),Captura los ajustes del operador (relación inversa observada en el EDA),Creada
+delta_almidon,Reactivos,almidon(t) − almidon(t−1),Captura los ajustes de dosificación del depresor,Creada
+regimen_flujo_reducido,Pulpa y régimen,1 si flujo_pulpa(t) < 387.7; 0 si no,Régimen de operación bimodal (retroalimentación del ACA 1),Creada
+almidon_x_regimen,Reactivos,almidon(t) × regimen_flujo_reducido(t),Permite que el efecto del almidón cambie según el régimen,Creada
+amina_media_3h,Reactivos,media de amina entre t−2 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+amina_media_6h,Reactivos,media de amina entre t−5 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+amina_media_12h,Reactivos,media de amina entre t−11 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+amina_media_24h,Reactivos,media de amina entre t−23 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+amina_de_6h,Reactivos,desviación estándar de amina entre t−5 y t,Estabilidad de la operación,Creada
+amina_de_24h,Reactivos,desviación estándar de amina entre t−23 y t,Estabilidad de la operación,Creada
+almidon_media_3h,Reactivos,media de almidon entre t−2 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+almidon_media_6h,Reactivos,media de almidon entre t−5 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+almidon_media_12h,Reactivos,media de almidon entre t−11 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+almidon_media_24h,Reactivos,media de almidon entre t−23 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+almidon_de_6h,Reactivos,desviación estándar de almidon entre t−5 y t,Estabilidad de la operación,Creada
+almidon_de_24h,Reactivos,desviación estándar de almidon entre t−23 y t,Estabilidad de la operación,Creada
+ph_media_3h,Pulpa y régimen,media de ph entre t−2 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+ph_media_6h,Pulpa y régimen,media de ph entre t−5 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+ph_media_12h,Pulpa y régimen,media de ph entre t−11 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+ph_media_24h,Pulpa y régimen,media de ph entre t−23 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+ph_de_6h,Pulpa y régimen,desviación estándar de ph entre t−5 y t,Estabilidad de la operación,Creada
+ph_de_24h,Pulpa y régimen,desviación estándar de ph entre t−23 y t,Estabilidad de la operación,Creada
+densidad_media_3h,Pulpa y régimen,media de densidad entre t−2 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+densidad_media_6h,Pulpa y régimen,media de densidad entre t−5 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+densidad_media_12h,Pulpa y régimen,media de densidad entre t−11 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+densidad_media_24h,Pulpa y régimen,media de densidad entre t−23 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+densidad_de_6h,Pulpa y régimen,desviación estándar de densidad entre t−5 y t,Estabilidad de la operación,Creada
+densidad_de_24h,Pulpa y régimen,desviación estándar de densidad entre t−23 y t,Estabilidad de la operación,Creada
+flujo_pulpa_media_3h,Pulpa y régimen,media de flujo_pulpa entre t−2 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+flujo_pulpa_media_6h,Pulpa y régimen,media de flujo_pulpa entre t−5 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+flujo_pulpa_media_12h,Pulpa y régimen,media de flujo_pulpa entre t−11 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+flujo_pulpa_media_24h,Pulpa y régimen,media de flujo_pulpa entre t−23 y t,Efecto acumulado y tiempo de residencia del proceso,Creada
+flujo_pulpa_de_6h,Pulpa y régimen,desviación estándar de flujo_pulpa entre t−5 y t,Estabilidad de la operación,Creada
+flujo_pulpa_de_24h,Pulpa y régimen,desviación estándar de flujo_pulpa entre t−23 y t,Estabilidad de la operación,Creada
+sio2_lag1,Memoria de la calidad,sio2_conc(t−1),Autocorrelación de la sílice; base de la persistencia,Creada
+sio2_lag2,Memoria de la calidad,sio2_conc(t−2),Autocorrelación de la sílice; base de la persistencia,Creada
+sio2_lag3,Memoria de la calidad,sio2_conc(t−3),Autocorrelación de la sílice; base de la persistencia,Creada
+sio2_lag6,Memoria de la calidad,sio2_conc(t−6),Autocorrelación de la sílice; base de la persistencia,Creada
+sio2_lag12,Memoria de la calidad,sio2_conc(t−12),Autocorrelación de la sílice; base de la persistencia,Creada
+sio2_lag24,Memoria de la calidad,sio2_conc(t−24),Autocorrelación de la sílice; base de la persistencia,Creada
+fe_conc_lag1,Memoria de la calidad,fe_conc(t−1),"Mismo análisis de laboratorio que la sílice, pero de la hora anterior: ya disponible",Creada
+sio2_media_3h,Memoria de la calidad,media de sio2_conc entre t−3 y t−1,Nivel reciente de la calidad,Creada
+sio2_media_6h,Memoria de la calidad,media de sio2_conc entre t−6 y t−1,Nivel reciente de la calidad,Creada
+sio2_media_12h,Memoria de la calidad,media de sio2_conc entre t−12 y t−1,Nivel reciente de la calidad,Creada
+sio2_media_24h,Memoria de la calidad,media de sio2_conc entre t−24 y t−1,Nivel reciente de la calidad,Creada
+sio2_de_6h,Memoria de la calidad,desviación estándar de sio2_conc entre t−6 y t−1,Inestabilidad reciente de la calidad,Creada
+sio2_de_24h,Memoria de la calidad,desviación estándar de sio2_conc entre t−24 y t−1,Inestabilidad reciente de la calidad,Creada
+hora_sin,Calendario,sin(2π·hora/24),Ciclo diario (turnos),Creada
+hora_cos,Calendario,cos(2π·hora/24),Ciclo diario (turnos),Creada
+dia_sin,Calendario,sin(2π·día/7),Ciclo semanal,Creada
+dia_cos,Calendario,cos(2π·día/7),Ciclo semanal,Creada

@@ -1,0 +1,9 @@
+﻿Modelo,Variante,Variables,RMSE CV,RMSE CV DE,MAE CV,R² CV,RMSE prueba,MAE prueba,R² prueba,Cambio RMSE CV (%),Cambio RMSE prueba (%)
+Lasso,Con ingeniería de características,79,0.7066,0.085,0.5109,0.4313,0.6906,0.4837,0.4922,0.0,0.0
+Lasso,Sin aire y nivel de columnas,61,0.7078,0.0838,0.5147,0.4291,0.6899,0.4871,0.4931,0.1703,-0.0884
+Lasso,Sin alimentación,77,0.7031,0.0791,0.5103,0.4359,0.6906,0.4837,0.4922,-0.4994,0.0
+Lasso,Sin calendario,75,0.7066,0.085,0.5109,0.4313,0.6906,0.4837,0.4922,0.0002,0.0
+Lasso,Sin memoria de la calidad,66,1.0382,0.2286,0.8341,-0.2462,0.9398,0.7441,0.0595,46.9299,36.0928
+Lasso,Sin pulpa y régimen,57,0.7047,0.0824,0.5091,0.4339,0.6906,0.4837,0.4922,-0.2684,0.0
+Lasso,Sin reactivos,59,0.7067,0.0852,0.5109,0.4312,0.6906,0.4837,0.4922,0.0152,0.0
+Lasso,Solo memoria de la calidad,13,0.7027,0.0761,0.513,0.4357,0.6899,0.4871,0.4931,-0.5463,-0.0884

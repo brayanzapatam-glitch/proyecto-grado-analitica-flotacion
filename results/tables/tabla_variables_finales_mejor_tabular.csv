@@ -1,0 +1,80 @@
+﻿Variable,Información mutua,Seleccionada,Grupo,Tipo
+sio2_lag1,0.6703760526480984,True,Memoria de la calidad,Creada
+sio2_media_3h,0.5502850979453777,True,Memoria de la calidad,Creada
+sio2_lag2,0.5063327334506189,True,Memoria de la calidad,Creada
+fe_conc_lag1,0.45292403473098286,True,Memoria de la calidad,Creada
+sio2_alim,0.4265925700886588,True,Alimentación,Original
+fe_alim,0.41484291663748785,True,Alimentación,Original
+sio2_lag3,0.39551399187279657,True,Memoria de la calidad,Creada
+sio2_media_6h,0.3736225046356001,True,Memoria de la calidad,Creada
+sio2_media_12h,0.26883161765154195,True,Memoria de la calidad,Creada
+sio2_lag6,0.2558067378322928,True,Memoria de la calidad,Creada
+sio2_de_24h,0.24456157668738499,True,Memoria de la calidad,Creada
+sio2_media_24h,0.23131388292984045,True,Memoria de la calidad,Creada
+flujo_pulpa_de_24h,0.22649493219665917,True,Pulpa y régimen,Creada
+sio2_de_6h,0.2219559448392019,True,Memoria de la calidad,Creada
+nivel_c3,0.1795042807979601,True,Aire y nivel de columnas,Original
+aire_c4_7,0.17675546306874157,True,Aire y nivel de columnas,Creada
+amina_de_24h,0.17241310855137382,True,Reactivos,Creada
+nivel_c1_3,0.1681422407827129,True,Aire y nivel de columnas,Creada
+aire_c4,0.16759527699447752,True,Aire y nivel de columnas,Original
+nivel_c2,0.15900204225726622,True,Aire y nivel de columnas,Original
+nivel_c1,0.15704863329937613,True,Aire y nivel de columnas,Original
+aire_c1,0.15358780873227884,True,Aire y nivel de columnas,Original
+almidon_de_24h,0.15319140454890423,True,Reactivos,Creada
+aire_c6,0.1452873753915651,True,Aire y nivel de columnas,Original
+aire_c1_3,0.14426863101265353,True,Aire y nivel de columnas,Creada
+sio2_lag12,0.1401339776108319,True,Memoria de la calidad,Creada
+aire_c7,0.13496885043967355,True,Aire y nivel de columnas,Original
+flujo_pulpa_media_24h,0.13233513905410677,True,Pulpa y régimen,Creada
+delta_almidon,0.1321005570045557,True,Reactivos,Creada
+nivel_c6,0.1300916317413705,True,Aire y nivel de columnas,Original
+aire_c5,0.1275433639108141,True,Aire y nivel de columnas,Original
+densidad_de_6h,0.12714478631527104,True,Pulpa y régimen,Creada
+densidad_de_24h,0.12631304038064783,True,Pulpa y régimen,Creada
+almidon_media_24h,0.12543495741677724,True,Reactivos,Creada
+sio2_lag24,0.12460417887425024,True,Memoria de la calidad,Creada
+nivel_c5,0.12399203915752866,True,Aire y nivel de columnas,Original
+densidad_media_3h,0.12361035208260951,True,Pulpa y régimen,Creada
+delta_amina,0.12005663329933025,True,Reactivos,Creada
+flujo_pulpa_de_6h,0.11794501542841473,True,Pulpa y régimen,Creada
+nivel_c7,0.11643938525696829,True,Aire y nivel de columnas,Original
+amina_media_24h,0.11551294155183012,True,Reactivos,Creada
+aire_c3,0.11502473238147903,True,Aire y nivel de columnas,Original
+almidon_de_6h,0.11227610242007735,True,Reactivos,Creada
+nivel_c4,0.10887800478976306,True,Aire y nivel de columnas,Original
+amina_de_6h,0.10720932731848887,True,Reactivos,Creada
+ph_media_12h,0.10651711899715544,True,Pulpa y régimen,Creada
+aire_c2,0.10463435040044411,True,Aire y nivel de columnas,Original
+nivel_c4_7,0.10158947331691781,True,Aire y nivel de columnas,Creada
+densidad,0.10131486719549798,True,Pulpa y régimen,Original
+ph_media_24h,0.10115379737840513,True,Pulpa y régimen,Creada
+densidad_media_12h,0.09524980562656538,True,Pulpa y régimen,Creada
+flujo_pulpa_media_12h,0.09415064374192283,True,Pulpa y régimen,Creada
+flujo_pulpa_media_3h,0.09174958141183343,True,Pulpa y régimen,Creada
+dia_sin,0.08752681353746317,True,Calendario,Creada
+amina_media_6h,0.0866169125825822,True,Reactivos,Creada
+almidon_media_3h,0.08602159785551766,True,Reactivos,Creada
+ph_media_6h,0.0827157014294535,False,Pulpa y régimen,Creada
+amina_media_3h,0.07997221884933481,False,Reactivos,Creada
+densidad_media_6h,0.07511059435540535,False,Pulpa y régimen,Creada
+amina_media_12h,0.07486985871857232,False,Reactivos,Creada
+densidad_media_24h,0.07351823191390583,False,Pulpa y régimen,Creada
+almidon_media_12h,0.07225658862366924,False,Reactivos,Creada
+dosis_amina,0.07214665838545908,False,Reactivos,Creada
+almidon_media_6h,0.07164945039043857,False,Reactivos,Creada
+ph_media_3h,0.07115260356101771,False,Pulpa y régimen,Creada
+ratio_amina_almidon,0.07047328287055343,False,Reactivos,Creada
+flujo_pulpa_media_6h,0.06818549047800815,False,Pulpa y régimen,Creada
+amina,0.06778079114114455,False,Reactivos,Original
+ph,0.057598487273128995,False,Pulpa y régimen,Original
+dia_cos,0.05535892845397683,False,Calendario,Creada
+regimen_flujo_reducido,0.04807283743479562,False,Pulpa y régimen,Creada
+ph_de_24h,0.047675307852057536,False,Pulpa y régimen,Creada
+dosis_almidon,0.04107621711641052,False,Reactivos,Creada
+almidon,0.03523386428125619,False,Reactivos,Original
+flujo_pulpa,0.026912897455380502,False,Pulpa y régimen,Original
+ph_de_6h,0.026796865611151688,False,Pulpa y régimen,Creada
+almidon_x_regimen,0.0,False,Reactivos,Creada
+hora_cos,0.0,False,Calendario,Creada
+hora_sin,0.0,False,Calendario,Creada
