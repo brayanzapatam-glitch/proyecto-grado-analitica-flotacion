@@ -1,0 +1,14 @@
+﻿Modelo,RMSE prueba ARIMA,RMSE prueba,DM,p,p Holm,"Resultado (Holm, 5 %)"
+Lasso,0.6848,0.6906,-0.865,0.387,1.0,Sin diferencia
+Regresión lineal,0.6848,0.6871,-0.573,0.567,1.0,Sin diferencia
+SVR (kernel RBF),0.6848,0.6872,-0.546,0.585,1.0,Sin diferencia
+Ridge,0.6848,0.6857,-0.314,0.754,1.0,Sin diferencia
+Random Forest,0.6848,0.6876,-0.493,0.622,1.0,Sin diferencia
+Perceptrón multicapa (MLP),0.6848,0.722,-4.017,6.51e-05,0.000781,ARIMA mejor
+Árbol de decisión,0.6848,0.7028,-2.196,0.0284,0.227,Sin diferencia
+XGBoost,0.6848,0.6975,-1.483,0.139,0.831,Sin diferencia
+LightGBM,0.6848,0.7005,-2.166,0.0306,0.227,Sin diferencia
+KNN,0.6848,0.7116,-3.445,0.000603,0.00603,ARIMA mejor
+Persistencia (línea base),0.6848,0.7401,-3.617,0.000319,0.00351,ARIMA mejor
+LSTM,0.6848,0.7458,-3.281,0.00108,0.00976,ARIMA mejor
+Media de entrenamiento,0.6848,0.9731,-6.113,1.58e-09,2.05e-08,ARIMA mejor

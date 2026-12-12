@@ -1,0 +1,5 @@
+﻿Modelo,Variables usadas,RMSE CV,RMSE prueba,% del |SHAP| en reactivos,% de la explicación en interacciones,% en interacciones con reactivos
+Lasso,56,0.7066,0.6906,0.0,,
+Random Forest,5,0.7135,0.6876,0.0,25.0277,0.0
+XGBoost,25,0.7307,0.6975,0.6529,10.8819,0.8828
+XGBoost (79 variables),79,0.7291,0.6953,2.0618,14.116,2.9362

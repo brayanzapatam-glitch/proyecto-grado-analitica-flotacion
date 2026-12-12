@@ -1,0 +1,6 @@
+﻿Fecha,Decisión,Motivo
+2026-12-10,Se complementan Friedman-Nemenyi y Wilcoxon-Holm (5 pliegues) con Diebold-Mariano sobre las horas de prueba,"Con 5 pliegues Wilcoxon no puede rechazar al 5 % (p mínimo exacto = 0,0625); la prueba de DM usa 741 horas que no participaron en ninguna elección"
+2026-12-10,IC 95 %: t de Student entre pliegues y bootstrap por bloques de 24 h (2000 remuestreos) en prueba,Las horas consecutivas están autocorrelacionadas; los bloques conservan esa dependencia
+2026-12-10,Ablación sobre Lasso (mejor modelo con variables de proceso) con 5 variantes y la misma validación,Lista de chequeo: mínimo 3 variantes con IC; ARIMA no tiene decisiones de ingeniería de variables que quitar
+2026-12-10,"Costo del error con diferenciales de sílice de Platts (0.50, 1.15, 2.85 USD/t por punto), expresado por cada 100 t/h; fracción evitada 0.5, falsa alarma 0.25 del costo medio de una hora alta",Retroalimentación del docente: traducir la Tabla 21 a impacto económico
+2026-12-10,El umbral de alarma se elige minimizando el costo en los pliegues de validación y se aplica a la prueba,La prueba no se usa para elegir nada

@@ -1,0 +1,57 @@
+﻿Variable,Grupo,Coeficiente (escala estándar),|SHAP| medio (puntos de % SiO₂)
+sio2_lag1,Memoria de la calidad,0.4575,0.3469
+sio2_media_3h,Memoria de la calidad,0.1921,0.1462
+aire_c1,Aire y nivel de columnas,-0.0287,0.024
+sio2_media_24h,Memoria de la calidad,0.0159,0.0125
+sio2_lag2,Memoria de la calidad,0.0052,0.004
+sio2_lag3,Memoria de la calidad,0.0031,0.0024
+fe_conc_lag1,Memoria de la calidad,-0.0,0.0
+sio2_alim,Alimentación,0.0,0.0
+sio2_media_6h,Memoria de la calidad,0.0,0.0
+fe_alim,Alimentación,-0.0,0.0
+sio2_lag6,Memoria de la calidad,0.0,0.0
+sio2_media_12h,Memoria de la calidad,0.0,0.0
+flujo_pulpa_de_24h,Pulpa y régimen,0.0,0.0
+sio2_de_6h,Memoria de la calidad,-0.0,0.0
+nivel_c3,Aire y nivel de columnas,0.0,0.0
+sio2_de_24h,Memoria de la calidad,0.0,0.0
+aire_c4_7,Aire y nivel de columnas,-0.0,0.0
+amina_de_24h,Reactivos,0.0,0.0
+aire_c4,Aire y nivel de columnas,0.0,0.0
+nivel_c1_3,Aire y nivel de columnas,0.0,0.0
+nivel_c2,Aire y nivel de columnas,0.0,0.0
+nivel_c1,Aire y nivel de columnas,0.0,0.0
+almidon_de_24h,Reactivos,0.0,0.0
+aire_c6,Aire y nivel de columnas,-0.0,0.0
+aire_c1_3,Aire y nivel de columnas,-0.0,0.0
+sio2_lag12,Memoria de la calidad,0.0,0.0
+aire_c7,Aire y nivel de columnas,-0.0,0.0
+flujo_pulpa_media_24h,Pulpa y régimen,-0.0,0.0
+delta_almidon,Reactivos,-0.0,0.0
+nivel_c6,Aire y nivel de columnas,-0.0,0.0
+aire_c5,Aire y nivel de columnas,-0.0,0.0
+densidad_de_6h,Pulpa y régimen,-0.0,0.0
+densidad_de_24h,Pulpa y régimen,-0.0,0.0
+almidon_media_24h,Reactivos,-0.0,0.0
+sio2_lag24,Memoria de la calidad,0.0,0.0
+nivel_c5,Aire y nivel de columnas,-0.0,0.0
+densidad_media_3h,Pulpa y régimen,0.0,0.0
+delta_amina,Reactivos,0.0,0.0
+flujo_pulpa_de_6h,Pulpa y régimen,0.0,0.0
+nivel_c7,Aire y nivel de columnas,-0.0,0.0
+amina_media_24h,Reactivos,0.0,0.0
+aire_c3,Aire y nivel de columnas,-0.0,0.0
+almidon_de_6h,Reactivos,0.0,0.0
+nivel_c4,Aire y nivel de columnas,-0.0,0.0
+amina_de_6h,Reactivos,-0.0,0.0
+ph_media_12h,Pulpa y régimen,-0.0,0.0
+aire_c2,Aire y nivel de columnas,-0.0,0.0
+nivel_c4_7,Aire y nivel de columnas,-0.0,0.0
+densidad,Pulpa y régimen,0.0,0.0
+ph_media_24h,Pulpa y régimen,-0.0,0.0
+densidad_media_12h,Pulpa y régimen,0.0,0.0
+flujo_pulpa_media_12h,Pulpa y régimen,-0.0,0.0
+flujo_pulpa_media_3h,Pulpa y régimen,-0.0,0.0
+dia_sin,Calendario,-0.0,0.0
+amina_media_6h,Reactivos,-0.0,0.0
+almidon_media_3h,Reactivos,-0.0,0.0

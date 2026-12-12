@@ -1,0 +1,5 @@
+﻿Modelo,Variables usadas (k),RMSE prueba (cuaderno 02),RMSE prueba (este cuaderno),Diferencia máxima por hora,Tiempo de entrenamiento (s)
+Lasso,56,0.6906,0.6906,1.3e-15,2.4
+Random Forest,5,0.6876,0.6876,1.3e-15,1.27
+XGBoost,25,0.6975,0.6975,4.4e-16,0.31
+LightGBM,5,0.7005,0.7005,4.4e-16,0.27

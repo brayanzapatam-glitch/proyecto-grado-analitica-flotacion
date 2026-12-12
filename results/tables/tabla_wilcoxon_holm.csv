@@ -1,0 +1,14 @@
+﻿Modelo,Pliegues en que gana ARIMA,Diferencia media de RMSE,W,p Wilcoxon,p Holm,"Significativo (Holm, 5 %)"
+Lasso,3,0.0123,3.0,0.3125,0.9375,No
+Regresión lineal,3,0.0152,3.0,0.3125,0.9375,No
+SVR (kernel RBF),3,0.017,3.0,0.3125,0.9375,No
+Ridge,5,0.0199,0.0,0.0625,0.8125,No
+Random Forest,4,0.0192,1.0,0.125,0.8125,No
+Perceptrón multicapa (MLP),4,0.0373,2.0,0.1875,0.9375,No
+Árbol de decisión,5,0.0319,0.0,0.0625,0.8125,No
+XGBoost,4,0.0364,2.0,0.1875,0.9375,No
+LightGBM,5,0.0355,0.0,0.0625,0.8125,No
+KNN,5,0.0425,0.0,0.0625,0.8125,No
+Persistencia (línea base),5,0.0703,0.0,0.0625,0.8125,No
+LSTM,5,0.1401,0.0,0.0625,0.8125,No
+Media de entrenamiento,5,0.3137,0.0,0.0625,0.8125,No

@@ -1,0 +1,7 @@
+﻿Variante,Variables disponibles,k,alpha,RMSE CV media,IC 95 % CV inferior,IC 95 % CV superior,RMSE prueba,IC 95 % prueba inferior,IC 95 % prueba superior,Cambio RMSE prueba vs completo (%),IC 95 % diferencia inferior,IC 95 % diferencia superior,Cambio RMSE CV vs completo (%),¿La decisión aporta?
+Modelo completo (Lasso optimizado),79,56,0.056,0.7066,0.6011,0.8121,0.6906,0.6159,0.7755,0.0,0.0,0.0,0.0,—
+Sin ingeniería de características,21,21,0.056,1.0176,0.77,1.2653,0.9466,0.8403,1.0675,37.074,0.1893,0.3316,44.0214,Sí (el IC excluye 0)
+Sin selección por información mutua,79,79,0.056,0.7065,0.6012,0.8118,0.6906,0.6159,0.7755,0.0,0.0,0.0,-0.0122,No concluyente
+Sin recorte IQR,79,56,0.056,0.7064,0.6013,0.8116,0.6906,0.6159,0.7755,0.0,0.0,0.0,-0.0242,No concluyente
+"Sin optimización de hiperparámetros (α = 1,0; todas las variables)",79,79,1.0,1.0079,0.8414,1.1745,0.9731,0.8713,1.0927,40.9153,0.2172,0.3583,42.6466,Sí (el IC excluye 0)
+Sin variables de memoria de la calidad,66,56,0.056,1.0382,0.7544,1.322,0.9398,0.8393,1.0535,36.0928,0.1909,0.3186,46.9299,Sí (el IC excluye 0)

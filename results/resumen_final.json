@@ -1,0 +1,259 @@
+{
+  "fecha_ejecucion": "2026-12-10",
+  "versiones": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "statsmodels": "0.15.0",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "shap": "0.54.1",
+    "scipy": "1.16.3"
+  },
+  "maquina": "2 núcleos de CPU, 12.7 GB de RAM",
+  "semilla": 42,
+  "horas_prueba": 741,
+  "umbral_alto": 3.682,
+  "reproducibilidad_max_dif": {
+    "Lasso": 1.3e-15,
+    "Random Forest": 1.3e-15,
+    "XGBoost": 4.4e-16,
+    "LightGBM": 4.4e-16
+  },
+  "friedman": {
+    "chi2": 46.943,
+    "gl": 13,
+    "p": 9.88e-06,
+    "F_iman_davenport": 10.399,
+    "p_iman_davenport": 2.49e-10,
+    "CD": 8.873,
+    "bloques": 5,
+    "modelos": 14,
+    "mejor": "ARIMA",
+    "puesto_mejor": 2.8
+  },
+  "nemenyi_grupos_cd": [
+    [
+      "ARIMA",
+      "Persistencia (línea base)"
+    ],
+    [
+      "SVR (kernel RBF)",
+      "LSTM"
+    ],
+    [
+      "Ridge",
+      "Media de entrenamiento"
+    ]
+  ],
+  "wilcoxon_min_p_holm": 0.8125,
+  "dm_vs_persistencia": {
+    "DM": -3.617,
+    "p": 0.000319,
+    "p_holm": 0.00351
+  },
+  "dm_supuesto_estacionariedad": {
+    "p_adf": 0.0,
+    "p_kpss": 0.1,
+    "estacionaria": true
+  },
+  "dm_significativos": [
+    "Perceptrón multicapa (MLP)",
+    "KNN",
+    "Persistencia (línea base)",
+    "LSTM",
+    "Media de entrenamiento"
+  ],
+  "ic_mejor": {
+    "RMSE CV media": 0.6943,
+    "IC 95 % CV inferior": 0.6053,
+    "IC 95 % CV superior": 0.7832,
+    "RMSE prueba": 0.6848,
+    "IC 95 % prueba inferior": 0.61,
+    "IC 95 % prueba superior": 0.7728,
+    "MAE prueba": 0.4715,
+    "IC 95 % MAE inferior": 0.4187,
+    "IC 95 % MAE superior": 0.535,
+    "Diferencia RMSE vs persistencia (prueba)": -0.0554,
+    "IC 95 % diferencia inferior": -0.0793,
+    "IC 95 % diferencia superior": -0.0318
+  },
+  "ic_persistencia": {
+    "RMSE CV media": 0.7645,
+    "IC 95 % CV inferior": 0.6724,
+    "IC 95 % CV superior": 0.8567,
+    "RMSE prueba": 0.7401,
+    "IC 95 % prueba inferior": 0.6527,
+    "IC 95 % prueba superior": 0.8385,
+    "MAE prueba": 0.4685,
+    "IC 95 % MAE inferior": 0.4056,
+    "IC 95 % MAE superior": 0.5433,
+    "Diferencia RMSE vs persistencia (prueba)": 0.0,
+    "IC 95 % diferencia inferior": 0.0,
+    "IC 95 % diferencia superior": 0.0
+  },
+  "ic_lasso": {
+    "RMSE CV media": 0.7066,
+    "IC 95 % CV inferior": 0.6011,
+    "IC 95 % CV superior": 0.8121,
+    "RMSE prueba": 0.6906,
+    "IC 95 % prueba inferior": 0.6159,
+    "IC 95 % prueba superior": 0.7755,
+    "MAE prueba": 0.4837,
+    "IC 95 % MAE inferior": 0.4305,
+    "IC 95 % MAE superior": 0.5484,
+    "Diferencia RMSE vs persistencia (prueba)": -0.0496,
+    "IC 95 % diferencia inferior": -0.0787,
+    "IC 95 % diferencia superior": -0.0201
+  },
+  "ablacion": {
+    "Modelo completo (Lasso optimizado)": {
+      "RMSE CV media": 0.7066,
+      "RMSE prueba": 0.6906,
+      "Cambio RMSE prueba vs completo (%)": 0.0,
+      "¿La decisión aporta?": "—"
+    },
+    "Sin ingeniería de características": {
+      "RMSE CV media": 1.0176,
+      "RMSE prueba": 0.9466,
+      "Cambio RMSE prueba vs completo (%)": 37.074,
+      "¿La decisión aporta?": "Sí (el IC excluye 0)"
+    },
+    "Sin selección por información mutua": {
+      "RMSE CV media": 0.7065,
+      "RMSE prueba": 0.6906,
+      "Cambio RMSE prueba vs completo (%)": 0.0,
+      "¿La decisión aporta?": "No concluyente"
+    },
+    "Sin recorte IQR": {
+      "RMSE CV media": 0.7064,
+      "RMSE prueba": 0.6906,
+      "Cambio RMSE prueba vs completo (%)": 0.0,
+      "¿La decisión aporta?": "No concluyente"
+    },
+    "Sin optimización de hiperparámetros (α = 1,0; todas las variables)": {
+      "RMSE CV media": 1.0079,
+      "RMSE prueba": 0.9731,
+      "Cambio RMSE prueba vs completo (%)": 40.9153,
+      "¿La decisión aporta?": "Sí (el IC excluye 0)"
+    },
+    "Sin variables de memoria de la calidad": {
+      "RMSE CV media": 1.0382,
+      "RMSE prueba": 0.9398,
+      "Cambio RMSE prueba vs completo (%)": 36.0928,
+      "¿La decisión aporta?": "Sí (el IC excluye 0)"
+    }
+  },
+  "arima_orden": [
+    2,
+    1,
+    2
+  ],
+  "arima_ljung_box_p": 8.162157232767214e-05,
+  "lasso_variables_activas": [
+    "sio2_lag1",
+    "sio2_media_3h",
+    "aire_c1",
+    "sio2_media_24h",
+    "sio2_lag2",
+    "sio2_lag3"
+  ],
+  "shap_lasso_top3": [
+    [
+      "sio2_lag1",
+      0.3469
+    ],
+    [
+      "sio2_media_3h",
+      0.1462
+    ],
+    [
+      "aire_c1",
+      0.024
+    ]
+  ],
+  "reactivos_no_lineales": [
+    {
+      "Modelo": "Lasso",
+      "Variables usadas": 56,
+      "RMSE CV": 0.7066,
+      "RMSE prueba": 0.6906,
+      "% del |SHAP| en reactivos": 0.0,
+      "% de la explicación en interacciones": NaN,
+      "% en interacciones con reactivos": NaN
+    },
+    {
+      "Modelo": "Random Forest",
+      "Variables usadas": 5,
+      "RMSE CV": 0.7135,
+      "RMSE prueba": 0.6876,
+      "% del |SHAP| en reactivos": 0.0,
+      "% de la explicación en interacciones": 25.0277,
+      "% en interacciones con reactivos": 0.0
+    },
+    {
+      "Modelo": "XGBoost",
+      "Variables usadas": 25,
+      "RMSE CV": 0.7307,
+      "RMSE prueba": 0.6975,
+      "% del |SHAP| en reactivos": 0.6529,
+      "% de la explicación en interacciones": 10.8819,
+      "% en interacciones con reactivos": 0.8828
+    },
+    {
+      "Modelo": "XGBoost (79 variables)",
+      "Variables usadas": 79,
+      "RMSE CV": 0.7291,
+      "RMSE prueba": 0.6953,
+      "% del |SHAP| en reactivos": 2.0618,
+      "% de la explicación en interacciones": 14.116,
+      "% en interacciones con reactivos": 2.9362
+    }
+  ],
+  "concordancia_shap_permutacion": [
+    {
+      "Modelo": "Lasso",
+      "Spearman": 0.661,
+      "Coincidencias en el top 5": 4.0
+    },
+    {
+      "Modelo": "XGBoost",
+      "Spearman": 0.473,
+      "Coincidencias en el top 5": 5.0
+    }
+  ],
+  "umbral_alarma_validacion": {
+    "ARIMA": 3.38,
+    "Lasso": 3.2,
+    "Persistencia (línea base)": 3.58
+  },
+  "costo_base": {
+    "ARIMA": {
+      "Horas altas": 71,
+      "Detectadas": 35,
+      "Falsas alarmas": 23,
+      "Costo total (USD)": 4275.8,
+      "Costo sin modelo (USD)": 5279.42,
+      "Ahorro por mes (USD, por cada 100 t/h)": 876.95
+    },
+    "Lasso": {
+      "Horas altas": 71,
+      "Detectadas": 33,
+      "Falsas alarmas": 23,
+      "Costo total (USD)": 4388.85,
+      "Costo sin modelo (USD)": 5279.42,
+      "Ahorro por mes (USD, por cada 100 t/h)": 778.17
+    },
+    "Persistencia (línea base)": {
+      "Horas altas": 71,
+      "Detectadas": 39,
+      "Falsas alarmas": 34,
+      "Costo total (USD)": 4385.3,
+      "Costo sin modelo (USD)": 5279.42,
+      "Ahorro por mes (USD, por cada 100 t/h)": 781.27
+    }
+  },
+  "dias_prueba": 34.3,
+  "tiempo_total_min": 1.5
+}

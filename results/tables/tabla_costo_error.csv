@@ -1,0 +1,19 @@
+﻿Escenario de diferencial,Modelo,Regla de alarma,Umbral de alarma (% SiO₂),Horas altas,Detectadas,No detectadas,Falsas alarmas,Costo horas altas (USD),Costo falsas alarmas (USD),Costo total (USD),Costo sin modelo (USD),Ahorro frente a no tener modelo (USD),"Ahorro por mes (USD, por cada 100 t/h)"
+Bajo (0.50 USD/t por punto),ARIMA,Umbral = percentil 90,3.68,71,22,49,12,1887.75,96.99,1984.74,2295.4,310.66,271.45
+Bajo (0.50 USD/t por punto),ARIMA,Umbral elegido en validación,3.38,71,35,36,23,1673.15,185.9,1859.05,2295.4,436.35,381.28
+Bajo (0.50 USD/t por punto),Lasso,Umbral = percentil 90,3.68,71,9,62,7,2127.35,56.58,2183.93,2295.4,111.47,97.4
+Bajo (0.50 USD/t por punto),Lasso,Umbral elegido en validación,3.2,71,33,38,23,1722.3,185.9,1908.2,2295.4,387.2,338.33
+Bajo (0.50 USD/t por punto),Persistencia (línea base),Umbral = percentil 90,3.68,71,36,35,32,1670.7,258.64,1929.34,2295.4,366.06,319.86
+Bajo (0.50 USD/t por punto),Persistencia (línea base),Umbral elegido en validación,3.58,71,39,32,34,1631.85,274.8,1906.65,2295.4,388.75,339.68
+Base (1.15 USD/t por punto),ARIMA,Umbral = percentil 90,3.68,71,22,49,12,4341.82,223.07,4564.9,5279.42,714.52,624.34
+Base (1.15 USD/t por punto),ARIMA,Umbral elegido en validación,3.38,71,35,36,23,3848.24,427.56,4275.8,5279.42,1003.62,876.95
+Base (1.15 USD/t por punto),Lasso,Umbral = percentil 90,3.68,71,9,62,7,4892.9,130.13,5023.03,5279.42,256.39,224.03
+Base (1.15 USD/t por punto),Lasso,Umbral elegido en validación,3.2,71,33,38,23,3961.29,427.56,4388.85,5279.42,890.57,778.17
+Base (1.15 USD/t por punto),Persistencia (línea base),Umbral = percentil 90,3.68,71,36,35,32,3842.61,594.86,4437.47,5279.42,841.95,735.68
+Base (1.15 USD/t por punto),Persistencia (línea base),Umbral elegido en validación,3.58,71,39,32,34,3753.25,632.04,4385.3,5279.42,894.12,781.27
+Alto (2.85 USD/t por punto),ARIMA,Umbral = percentil 90,3.68,71,22,49,12,10760.17,552.84,11313.01,13083.78,1770.77,1547.27
+Alto (2.85 USD/t por punto),ARIMA,Umbral elegido en validación,3.38,71,35,36,23,9536.95,1059.6,10596.56,13083.78,2487.22,2173.3
+Alto (2.85 USD/t por punto),Lasso,Umbral = percentil 90,3.68,71,9,62,7,12125.89,322.49,12448.38,13083.78,635.4,555.2
+Alto (2.85 USD/t por punto),Lasso,Umbral elegido en validación,3.2,71,33,38,23,9817.11,1059.6,10876.71,13083.78,2207.07,1928.51
+Alto (2.85 USD/t por punto),Persistencia (línea base),Umbral = percentil 90,3.68,71,36,35,32,9522.99,1474.23,10997.22,13083.78,2086.56,1823.21
+Alto (2.85 USD/t por punto),Persistencia (línea base),Umbral elegido en validación,3.58,71,39,32,34,9301.54,1566.37,10867.91,13083.78,2215.87,1936.19

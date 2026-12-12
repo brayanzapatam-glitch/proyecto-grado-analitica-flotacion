@@ -1,0 +1,4 @@
+﻿Caso,Hora,% SiO₂ real,% SiO₂ predicho (Lasso),% SiO₂ predicho (ARIMA),Predicción media (Lasso),sio2_lag1 (valor),sio2_lag1 (SHAP),sio2_media_3h (valor),sio2_media_3h (SHAP),sio2_media_24h (valor),sio2_media_24h (SHAP),aire_c1 (valor),aire_c1 (SHAP)
+Sílice alta detectada,2017-08-30 03:00:00,5.08,3.86,4.13,2.141,4.99,1.317,3.917,0.394,3.11,0.024,,
+Sílice alta no detectada,2017-08-28 17:00:00,5.53,2.34,2.28,2.141,2.39,0.128,2.587,0.101,,,299.675,-0.024
+Falsa alarma,2017-08-30 14:00:00,3.5,4.11,4.37,2.141,5.06,1.349,4.84,0.597,3.402,0.032,,

@@ -1,0 +1,14 @@
+﻿Modelo,Grupo,|SHAP| medio sumado,% del total
+Random Forest,Alimentación,0.0196,3.0834
+Random Forest,Memoria de la calidad,0.6147,96.9166
+XGBoost,Aire y nivel de columnas,0.0147,2.6567
+XGBoost,Alimentación,0.0005,0.0885
+XGBoost,Memoria de la calidad,0.5329,96.6019
+XGBoost,Pulpa y régimen,0.0,0.0
+XGBoost,Reactivos,0.0036,0.6529
+XGBoost (79 variables),Aire y nivel de columnas,0.0204,3.5288
+XGBoost (79 variables),Alimentación,0.0001,0.0189
+XGBoost (79 variables),Calendario,0.0004,0.061
+XGBoost (79 variables),Memoria de la calidad,0.5369,92.8384
+XGBoost (79 variables),Pulpa y régimen,0.0086,1.4912
+XGBoost (79 variables),Reactivos,0.0119,2.0618

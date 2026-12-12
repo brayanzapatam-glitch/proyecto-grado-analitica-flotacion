@@ -1,0 +1,82 @@
+﻿Modelo,Variable,Grupo,|SHAP| medio,Puesto SHAP,Aumento del RMSE al permutar,Puesto permutación
+Lasso,sio2_lag1,Memoria de la calidad,0.34691,1,0.26933,1
+Lasso,sio2_media_3h,Memoria de la calidad,0.14617,2,0.05605,2
+Lasso,aire_c1,Aire y nivel de columnas,0.02399,3,-0.00015,56
+Lasso,sio2_media_24h,Memoria de la calidad,0.01249,4,0.00135,3
+Lasso,sio2_lag2,Memoria de la calidad,0.00401,5,0.00043,4
+Lasso,sio2_lag3,Memoria de la calidad,0.00243,6,3e-05,5
+Lasso,fe_conc_lag1,Memoria de la calidad,0.0,7,0.0,6
+Lasso,sio2_alim,Alimentación,0.0,7,0.0,6
+Lasso,fe_alim,Alimentación,0.0,7,0.0,6
+Lasso,sio2_media_6h,Memoria de la calidad,0.0,7,0.0,6
+Lasso,sio2_media_12h,Memoria de la calidad,0.0,7,0.0,6
+Lasso,sio2_lag6,Memoria de la calidad,0.0,7,0.0,6
+Lasso,sio2_de_24h,Memoria de la calidad,0.0,7,0.0,6
+Lasso,flujo_pulpa_de_24h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,sio2_de_6h,Memoria de la calidad,0.0,7,0.0,6
+Lasso,nivel_c3,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,aire_c4_7,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,amina_de_24h,Reactivos,0.0,7,0.0,6
+Lasso,nivel_c1_3,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,aire_c4,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,nivel_c2,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,nivel_c1,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,almidon_de_24h,Reactivos,0.0,7,0.0,6
+Lasso,aire_c6,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,aire_c1_3,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,sio2_lag12,Memoria de la calidad,0.0,7,0.0,6
+Lasso,aire_c7,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,flujo_pulpa_media_24h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,delta_almidon,Reactivos,0.0,7,0.0,6
+Lasso,nivel_c6,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,aire_c5,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,densidad_de_6h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,densidad_de_24h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,almidon_media_24h,Reactivos,0.0,7,0.0,6
+Lasso,sio2_lag24,Memoria de la calidad,0.0,7,0.0,6
+Lasso,nivel_c5,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,densidad_media_3h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,delta_amina,Reactivos,0.0,7,0.0,6
+Lasso,flujo_pulpa_de_6h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,nivel_c7,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,amina_media_24h,Reactivos,0.0,7,0.0,6
+Lasso,aire_c3,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,almidon_de_6h,Reactivos,0.0,7,0.0,6
+Lasso,nivel_c4,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,amina_de_6h,Reactivos,0.0,7,0.0,6
+Lasso,ph_media_12h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,aire_c2,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,nivel_c4_7,Aire y nivel de columnas,0.0,7,0.0,6
+Lasso,densidad,Pulpa y régimen,0.0,7,0.0,6
+Lasso,ph_media_24h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,densidad_media_12h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,flujo_pulpa_media_12h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,flujo_pulpa_media_3h,Pulpa y régimen,0.0,7,0.0,6
+Lasso,dia_sin,Calendario,0.0,7,0.0,6
+Lasso,amina_media_6h,Reactivos,0.0,7,0.0,6
+Lasso,almidon_media_3h,Reactivos,0.0,7,0.0,6
+XGBoost,sio2_lag1,Memoria de la calidad,0.27103,1,0.18207,1
+XGBoost,sio2_media_3h,Memoria de la calidad,0.10897,2,0.03773,2
+XGBoost,sio2_lag2,Memoria de la calidad,0.0636,3,0.01716,3
+XGBoost,fe_conc_lag1,Memoria de la calidad,0.04343,4,0.0122,4
+XGBoost,sio2_media_6h,Memoria de la calidad,0.02358,5,0.00261,5
+XGBoost,sio2_media_24h,Memoria de la calidad,0.01063,6,0.00091,6
+XGBoost,sio2_lag3,Memoria de la calidad,0.009,7,0.0005,7
+XGBoost,aire_c1,Aire y nivel de columnas,0.00561,8,-1e-05,17
+XGBoost,aire_c4,Aire y nivel de columnas,0.00314,9,-0.00065,25
+XGBoost,aire_c1_3,Aire y nivel de columnas,0.00313,10,-1e-05,15
+XGBoost,almidon_de_24h,Reactivos,0.00281,11,-0.00046,24
+XGBoost,sio2_de_24h,Memoria de la calidad,0.00211,12,-1e-05,16
+XGBoost,aire_c6,Aire y nivel de columnas,0.00118,13,6e-05,9
+XGBoost,amina_de_24h,Reactivos,0.00079,14,-0.00018,23
+XGBoost,nivel_c1,Aire y nivel de columnas,0.00058,15,-8e-05,21
+XGBoost,nivel_c1_3,Aire y nivel de columnas,0.00049,16,-6e-05,20
+XGBoost,sio2_alim,Alimentación,0.00049,17,-0.00012,22
+XGBoost,sio2_lag6,Memoria de la calidad,0.00027,18,2e-05,10
+XGBoost,sio2_media_12h,Memoria de la calidad,0.00024,19,6e-05,8
+XGBoost,nivel_c3,Aire y nivel de columnas,0.0002,20,-2e-05,18
+XGBoost,nivel_c2,Aire y nivel de columnas,0.00018,21,1e-05,12
+XGBoost,aire_c4_7,Aire y nivel de columnas,0.00014,22,2e-05,11
+XGBoost,sio2_de_6h,Memoria de la calidad,8e-05,23,-5e-05,19
+XGBoost,fe_alim,Alimentación,0.0,24,0.0,13
+XGBoost,flujo_pulpa_de_24h,Pulpa y régimen,0.0,24,0.0,13

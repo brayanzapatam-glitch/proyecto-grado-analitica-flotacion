@@ -1,0 +1,22 @@
+﻿Agrupación,Grupo,Horas,Modelo,RMSE,IC 95 % inferior,IC 95 % superior,Sesgo medio (real − predicho)
+Régimen de flujo,Flujo reducido,495,ARIMA,0.6868,0.5923,0.7705,-0.0819
+Régimen de flujo,Flujo reducido,495,Lasso,0.684,0.6068,0.7736,-0.05
+Régimen de flujo,Flujo reducido,495,Persistencia (línea base),0.7523,0.6519,0.8471,-0.0325
+Régimen de flujo,Flujo normal,246,ARIMA,0.6807,0.5343,0.8349,0.0554
+Régimen de flujo,Flujo normal,246,Lasso,0.7036,0.5598,0.8796,0.0947
+Régimen de flujo,Flujo normal,246,Persistencia (línea base),0.7152,0.5654,0.9015,0.0845
+Mes,2017-08,560,ARIMA,0.6513,0.5626,0.7346,-0.029
+Mes,2017-08,560,Lasso,0.6624,0.5729,0.7423,-0.0277
+Mes,2017-08,560,Persistencia (línea base),0.701,0.605,0.7902,0.0102
+Mes,2017-09,181,ARIMA,0.7792,0.5901,0.931,-0.059
+Mes,2017-09,181,Lasso,0.7713,0.5845,0.9068,0.0776
+Mes,2017-09,181,Persistencia (línea base),0.85,0.6358,1.036,-0.0056
+Nivel de sílice real,Media (2 a 3.68 %),235,ARIMA,0.6095,0.5279,0.7313,0.1314
+Nivel de sílice real,Media (2 a 3.68 %),235,Lasso,0.5767,0.5213,0.6655,0.2109
+Nivel de sílice real,Media (2 a 3.68 %),235,Persistencia (línea base),0.7861,0.6529,0.9586,0.0583
+Nivel de sílice real,Baja (< 2 %),435,ARIMA,0.4987,0.43,0.5534,-0.3227
+Nivel de sílice real,Baja (< 2 %),435,Lasso,0.4803,0.4295,0.5269,-0.3374
+Nivel de sílice real,Baja (< 2 %),435,Persistencia (línea base),0.5264,0.4341,0.5891,-0.1591
+Nivel de sílice real,Alta (> 3.68 %),71,ARIMA,1.463,1.1405,1.7093,1.1629
+Nivel de sílice real,Alta (> 3.68 %),71,Lasso,1.5693,1.2806,1.7743,1.3486
+Nivel de sílice real,Alta (> 3.68 %),71,Persistencia (línea base),1.405,1.0324,1.6584,0.8476

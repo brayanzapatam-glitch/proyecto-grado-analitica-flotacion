@@ -1,0 +1,12 @@
+{
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scikit-learn": "1.6.1",
+  "statsmodels": "0.15.0",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "shap": "0.54.1",
+  "scipy": "1.16.3",
+  "maquina": "2 n\u00facleos de CPU, 12.7 GB de RAM"
+}

@@ -1,0 +1,41 @@
+﻿Modelo,Variable 1,Variable 2,"Interacción (|SHAP| medio, ×2)",% de la explicación total,Incluye reactivos
+Random Forest,sio2_lag1,sio2_media_3h,0.08129,7.47162,False
+Random Forest,sio2_lag1,sio2_lag2,0.0619,5.68987,False
+Random Forest,sio2_lag1,fe_conc_lag1,0.03268,3.00383,False
+Random Forest,sio2_media_3h,fe_conc_lag1,0.0251,2.3067,False
+Random Forest,sio2_media_3h,sio2_lag2,0.02411,2.21639,False
+Random Forest,sio2_lag1,sio2_alim,0.01791,1.64592,False
+Random Forest,sio2_lag2,fe_conc_lag1,0.01068,0.98187,False
+Random Forest,sio2_media_3h,sio2_alim,0.00846,0.77728,False
+Random Forest,sio2_lag2,sio2_alim,0.00678,0.62295,False
+Random Forest,fe_conc_lag1,sio2_alim,0.00339,0.31123,False
+XGBoost,sio2_lag1,sio2_lag2,0.00892,1.3964,False
+XGBoost,sio2_lag1,sio2_media_3h,0.00603,0.94442,False
+XGBoost,sio2_lag2,fe_conc_lag1,0.006,0.9399,False
+XGBoost,sio2_lag1,aire_c4,0.00404,0.63324,False
+XGBoost,fe_conc_lag1,sio2_media_6h,0.00341,0.53455,False
+XGBoost,sio2_lag2,sio2_media_6h,0.00341,0.53447,False
+XGBoost,fe_conc_lag1,sio2_de_24h,0.00288,0.45097,False
+XGBoost,sio2_lag2,sio2_lag3,0.0028,0.43774,False
+XGBoost,sio2_media_3h,fe_conc_lag1,0.00222,0.34811,False
+XGBoost,sio2_lag1,almidon_de_24h,0.00211,0.33021,True
+XGBoost,sio2_media_3h,sio2_lag2,0.00209,0.32798,False
+XGBoost,fe_conc_lag1,almidon_de_24h,0.00188,0.29493,True
+XGBoost,sio2_lag2,sio2_media_24h,0.00187,0.29292,False
+XGBoost,sio2_lag1,aire_c1,0.00164,0.25737,False
+XGBoost,sio2_lag1,sio2_lag3,0.00163,0.25493,False
+XGBoost (79 variables),sio2_lag1,sio2_lag2,0.01047,1.51795,False
+XGBoost (79 variables),sio2_lag1,sio2_media_3h,0.01024,1.48512,False
+XGBoost (79 variables),sio2_lag2,fe_conc_lag1,0.00879,1.27535,False
+XGBoost (79 variables),sio2_lag1,aire_c4,0.00599,0.86896,False
+XGBoost (79 variables),sio2_media_3h,amina_media_3h,0.0045,0.65315,True
+XGBoost (79 variables),sio2_lag1,flujo_pulpa_media_24h,0.00341,0.49396,False
+XGBoost (79 variables),sio2_lag2,aire_c3,0.00317,0.46042,False
+XGBoost (79 variables),sio2_lag1,flujo_pulpa_media_12h,0.003,0.43516,False
+XGBoost (79 variables),fe_conc_lag1,sio2_media_6h,0.00239,0.34641,False
+XGBoost (79 variables),sio2_lag1,amina_media_3h,0.00225,0.32651,True
+XGBoost (79 variables),sio2_media_3h,sio2_lag2,0.00216,0.31336,False
+XGBoost (79 variables),sio2_lag1,dosis_amina,0.00205,0.29762,True
+XGBoost (79 variables),sio2_media_3h,dosis_amina,0.00199,0.2882,True
+XGBoost (79 variables),sio2_media_6h,aire_c3,0.00195,0.28297,False
+XGBoost (79 variables),sio2_lag1,amina_media_6h,0.00151,0.21848,True

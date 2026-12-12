@@ -1,0 +1,11 @@
+﻿Modelo,Variable 1,Variable 2,"Interacción (|SHAP| medio, ×2)",% de la explicación total,Incluye reactivos
+XGBoost,sio2_lag1,almidon_de_24h,0.00211,0.33021,True
+XGBoost,fe_conc_lag1,almidon_de_24h,0.00188,0.29493,True
+XGBoost,sio2_lag1,amina_de_24h,0.00132,0.20679,True
+XGBoost,sio2_lag2,almidon_de_24h,0.00032,0.05087,True
+XGBoost,sio2_media_3h,amina_de_24h,0.0,0.0,True
+XGBoost (79 variables),sio2_media_3h,amina_media_3h,0.0045,0.65315,True
+XGBoost (79 variables),sio2_lag1,amina_media_3h,0.00225,0.32651,True
+XGBoost (79 variables),sio2_lag1,dosis_amina,0.00205,0.29762,True
+XGBoost (79 variables),sio2_media_3h,dosis_amina,0.00199,0.2882,True
+XGBoost (79 variables),sio2_lag1,amina_media_6h,0.00151,0.21848,True
